@@ -1,6 +1,7 @@
 # Welcome to my-datastructures-and-algorithm-learning with java I'll doing it for 100days!
 * day1: Studied linkedlist data-structure and implemented it with java.
 * day2: Started reading a java book and made some note.
+* day3: Spent time in learning the book  Robert Lafore Java Data Structures and Algorithms.Continuation of Yesterday
 
 
 
