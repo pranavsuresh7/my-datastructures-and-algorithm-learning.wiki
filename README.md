@@ -4,7 +4,7 @@
 * day3: Spent time in learning the book  Robert Lafore Java Data Structures and Algorithms.Continuation of Yesterday
 * day4: Studied singly LinkedList and started to studying Doubly LinkedList
 * day5: Studied double LinkedList and done with some basic operation with that datastructure.
-
+* day6: Studied circular linkedlist and implemented it.
 
 
 
